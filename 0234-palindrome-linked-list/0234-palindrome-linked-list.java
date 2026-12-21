@@ -10,8 +10,9 @@
  */
 class Solution {
     public boolean isPalindrome(ListNode head) {
-
-        ListNode slow = head, fast = head, rev = null;
+        ListNode slow = head;
+        ListNode fast = head;
+        ListNode rev = null;
         while(fast != null && fast.next != null){
             ListNode temp = slow;
             slow = slow.next;
@@ -19,13 +20,16 @@ class Solution {
             temp.next = rev;
             rev = temp;
         }
+
         if(fast != null)
             slow = slow.next;
+
         while(slow != null && slow.val == rev.val){
             slow = slow.next;
             rev = rev.next;
         }
 
-        return slow==null ;
+
+        return slow == null;
     }
 }
