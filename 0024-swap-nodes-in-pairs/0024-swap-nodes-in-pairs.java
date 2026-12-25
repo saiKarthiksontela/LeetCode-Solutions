@@ -11,28 +11,31 @@
 class Solution {
     public ListNode swapPairs(ListNode head) {
 
-        ListNode x = head, temp = null, prev = null;
         if(head == null || head.next == null)
             return head;
-        temp = x;
-        x = x.next;
+
+        ListNode x = head.next;
+        ListNode prev = head;
+
         head = x;
-        temp.next = x.next;
-        x.next = temp;
-        x = temp;
+        prev.next = x.next;
+        x.next = prev;
+
+        x = prev;
 
         while(x.next != null && x.next.next != null){
-            prev = temp.next;
-            x = prev.next;
+            ListNode temp = prev.next;
+            x = temp.next;
 
-            temp.next = x;
-            prev.next = x.next;
-            x.next = prev;
+            prev.next = x;
+            temp.next = x.next;
+            x.next = temp;
 
-            x = prev;
-            temp = x;
+            x = temp;
+            prev = x;
         }
 
         return head;
+
     }
 }
