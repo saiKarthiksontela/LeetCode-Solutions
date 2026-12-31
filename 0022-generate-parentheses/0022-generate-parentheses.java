@@ -1,25 +1,23 @@
 class Solution {
 
-    ArrayList<String> result = new ArrayList<>();
-
+    List<String> result = new ArrayList<>();
+    
     public List<String> generateParenthesis(int n) {
         par(n, 0, 0, "");
         return result;
+
     }
 
-    void par(int n, int open, int close, String str){
+    public void par(int n, int open, int closed, String str){
 
-        if(str.length() == n*2){
+        if(str.length() == 2*n){
             result.add(str);
             return;
         }
-
-
         if(open < n)
-            par(n, open+1, close, str+"(");
-        if(close < open)
-            par(n, open, close+1, str+")");
+            par(n, open + 1, closed, str+"(");
 
-}
-
+        if(closed < open)
+            par(n, open, closed+1, str+")");
+    }
 }
