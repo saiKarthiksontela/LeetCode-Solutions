@@ -1,6 +1,8 @@
 class Solution {
     public int maxSubArray(int[] nums) {
         
+        // Kadane's Algo 
+        
         int maxi = Integer.MIN_VALUE;
         int sum = 0;
 
