@@ -6,6 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- | ------- |
 | [0039-combination-sum](https://github.com/saiKarthiksontela/LeetCode-Solutions/tree/master/0039-combination-sum) |
 | [0040-combination-sum-ii](https://github.com/saiKarthiksontela/LeetCode-Solutions/tree/master/0040-combination-sum-ii) |
+| [0053-maximum-subarray](https://github.com/saiKarthiksontela/LeetCode-Solutions/tree/main/0053-maximum-subarray/) | Medium |
 | [0078-subsets](https://github.com/saiKarthiksontela/LeetCode-Solutions/tree/main/0078-subsets/) | Medium |
 | [0090-subsets-ii](https://github.com/saiKarthiksontela/LeetCode-Solutions/tree/master/0090-subsets-ii) |
 | [0169-majority-element](https://github.com/saiKarthiksontela/LeetCode-Solutions/tree/main/0169-majority-element/) | Easy |
@@ -30,6 +31,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0022-generate-parentheses](https://github.com/saiKarthiksontela/LeetCode-Solutions/tree/master/0022-generate-parentheses) |
+| [0053-maximum-subarray](https://github.com/saiKarthiksontela/LeetCode-Solutions/tree/main/0053-maximum-subarray/) | Medium |
 ## Bracket Sequences
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -49,6 +51,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Divide and Conquer
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0053-maximum-subarray](https://github.com/saiKarthiksontela/LeetCode-Solutions/tree/main/0053-maximum-subarray/) | Medium |
 | [0169-majority-element](https://github.com/saiKarthiksontela/LeetCode-Solutions/tree/main/0169-majority-element/) | Easy |
 ## Sorting
 | Problem Name | Difficulty |
