@@ -1,28 +1,43 @@
 class Solution {
     public List<List<Integer>> threeSum(int[] nums) {
         
-        HashSet<List<Integer>> result = new HashSet<>();
-        
+        List<List<Integer>> result = new ArrayList<>();
 
-        for(int i = 0; i < nums.length; i++){
+        Arrays.sort(nums);
 
-            HashSet<Integer> set = new HashSet<>();
+        for(int i = 0 ; i < nums.length ; i++){
 
-            for(int j = i+1; j < nums.length; j++){
+            if(i > 0 && nums[i] == nums[i-1]) continue;
 
-                int k = -(nums[i] + nums[j]);
+            int j = i+1;
+            int k = nums.length - 1;
 
-                if(set.contains(k)){
+            while(j < k){
 
-                    List<Integer> list = new ArrayList<>(Arrays.asList(nums[i], nums[j], k));
-                    list.sort(null);
-                    result.add(list);
-                    
+                int sum = nums[i] + nums[j] + nums[k];
+
+                if(sum < 0){
+                    j++;
+                    while(j < k && nums[j] == nums[j-1]) j++;
                 }
-                set.add(nums[j]);
+
+                else if(sum > 0){
+                    k--;
+                    while(j < k && nums[k] == nums[k+1]) k--;
+                }
+
+                else{
+
+                    result.add(Arrays.asList(nums[i], nums[j], nums[k]));
+                    j++;
+                    k--;
+
+                    while(j < k && nums[j] == nums[j-1]) j++;
+                    while(j < k && nums[k] == nums[k+1]) k--;
+                }
             }
         }
-        return new ArrayList<>(result);
+         return result;   
+        }
         
     }
-}
