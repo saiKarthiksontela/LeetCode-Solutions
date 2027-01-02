@@ -3,6 +3,8 @@ class Solution {
         
         int low = 0, mid = 0, high = nums.length-1;
 
+        // Dutch National Algo
+
         while(mid <= high){
 
             if(nums[mid] == 0){
