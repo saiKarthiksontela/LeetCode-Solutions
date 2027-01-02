@@ -4,6 +4,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0015-3sum](https://github.com/saiKarthiksontela/LeetCode-Solutions/tree/main/0015-3sum/) | Medium |
 | [0039-combination-sum](https://github.com/saiKarthiksontela/LeetCode-Solutions/tree/master/0039-combination-sum) |
 | [0040-combination-sum-ii](https://github.com/saiKarthiksontela/LeetCode-Solutions/tree/master/0040-combination-sum-ii) |
 | [0053-maximum-subarray](https://github.com/saiKarthiksontela/LeetCode-Solutions/tree/main/0053-maximum-subarray/) | Medium |
@@ -59,6 +60,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Sorting
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0015-3sum](https://github.com/saiKarthiksontela/LeetCode-Solutions/tree/main/0015-3sum/) | Medium |
 | [0075-sort-colors](https://github.com/saiKarthiksontela/LeetCode-Solutions/tree/main/0075-sort-colors/) | Medium |
 | [0169-majority-element](https://github.com/saiKarthiksontela/LeetCode-Solutions/tree/main/0169-majority-element/) | Easy |
 | [0229-majority-element-ii](https://github.com/saiKarthiksontela/LeetCode-Solutions/tree/main/0229-majority-element-ii/) | Medium |
@@ -75,6 +77,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Two Pointers
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0015-3sum](https://github.com/saiKarthiksontela/LeetCode-Solutions/tree/main/0015-3sum/) | Medium |
 | [0075-sort-colors](https://github.com/saiKarthiksontela/LeetCode-Solutions/tree/main/0075-sort-colors/) | Medium |
 ## Quicksort
 | Problem Name | Difficulty |
